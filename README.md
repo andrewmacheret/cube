@@ -33,4 +33,8 @@ Once a day, the Canary workflow (`.github/workflows/canary.yml`) checks the page
 
 ## Deploy
 
-Pushes to `master` run the tests, build the site, copy `dist/` to `s3://andrewmacheret.com/projects/cube`, and clear the CloudFront cache through GitHub Actions (see `.github/workflows/deploy.yml`). The workflow signs in to AWS with GitHub OIDC using the IAM role in the `AWS_ROLE_ARN` repo variable.
+Pushes to `master` run the tests, build the site, copy `dist/` to `s3://andrewmacheret.com/projects/cube`, and clear the CloudFront cache through GitHub Actions (see `.github/workflows/deploy.yml`). The workflow signs in to AWS with GitHub OIDC using the IAM role in the `AWS_ROLE_ARN` repo variable, and reads the CloudFront distribution ID from the `CLOUDFRONT_DISTRIBUTION_ID` repo variable.
+
+## Run your own copy
+
+Follow the [shared steps](https://github.com/andrewmacheret/andrewmacheret.com#running-your-own-copy-of-a-project) for hosting and the deploy workflow. There's nothing else to set up.
