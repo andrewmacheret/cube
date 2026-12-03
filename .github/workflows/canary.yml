@@ -11,4 +11,4 @@ jobs:
   healthcheck:
     uses: andrewmacheret/canary/.github/workflows/healthcheck.yml@master
     with:
-      url: https://andrewmacheret.com/projects/cube/healthcheck/
+      url: https://andrewmacheret.com/projects/cube/healthcheck
